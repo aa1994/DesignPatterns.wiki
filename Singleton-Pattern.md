@@ -1,1 +1,1 @@
-Singleton Pattern is part of the Creational Design Pattern category
+Singleton Pattern is part of the **Creational Design Pattern** category
